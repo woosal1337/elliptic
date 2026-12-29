@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { linkProps } from "@/lib/analytics";
 import { Button, Container, Section } from "@elliptic/ui";
 import { ArrowRight } from "lucide-react";
 
@@ -17,13 +16,13 @@ export function FinalCTA() {
           </h2>
           <div className="mt-12 flex flex-col items-center gap-3 sm:flex-row">
             <Button asChild variant="primary" size="xl">
-              <Link href="/signup" {...linkProps("/signup", "final-cta")}>
+              <Link href="/signup">
                 Start free
                 <ArrowRight />
               </Link>
             </Button>
             <Button asChild variant="outline" size="xl">
-              <Link href="/contact" {...linkProps("/contact", "final-cta")}>
+              <Link href="/contact">
                 Talk to us
               </Link>
             </Button>
